@@ -469,7 +469,9 @@ If you find MTP helpful, please consider giving this repo a ⭐ and citing:
 
 ## 🎺 Statement
 
-This project is for research purpose only. For any other questions please contact di.wang at [gmail.com](mailto:wd74108520@gmail.com) or [whu.edu.cn](mailto:d_wang@whu.edu.cn).
+Di Wang's original code and documentation are licensed under [MITNC-1.0](LICENSE). The research-only restriction remains in place for project datasets and model checkpoints. Third-party materials retain their original terms.
+
+For any other questions please contact di.wang at [gmail.com](mailto:wd74108520@gmail.com) or [whu.edu.cn](mailto:d_wang@whu.edu.cn).
 
 ## 💖 Thanks
 
